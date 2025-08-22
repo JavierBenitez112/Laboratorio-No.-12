@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\javib\OneDrive\Escritorio\graficas\MazeRunner\target\debug\build\raylib-sys-92cfea930f2f3a9f\out\build\CMakeFiles\c108b7a69945b5a07ee39045a36f5d7e\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{6036DBC1-9484-3B8C-880F-FC999B0DD30D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
