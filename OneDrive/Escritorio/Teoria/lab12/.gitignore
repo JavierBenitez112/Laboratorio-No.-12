@@ -1,0 +1,44 @@
+# Archivos compilados de Haskell
+*.hi
+*.o
+*.exe
+*.dyn_hi
+*.dyn_o
+*.p_hi
+*.p_o
+
+# Ejecutables de Haskell (Windows)
+*.exe
+
+# Ejecutables de Haskell (Linux/Mac)
+Borrar
+Lambda
+n-esima
+Traspuesta
+
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Entornos virtuales de Python
+venv/
+env/
+ENV/
+.venv
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Archivos del IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
